@@ -225,6 +225,12 @@ footer .in{padding-block:24px;display:flex;justify-content:space-between;flex-wr
 .rv-r{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .rv-page ul{margin:2px 0 6px;padding-left:22px}
 .rv-page[hidden]{display:none!important}
+.resumes{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.resumes{grid-template-columns:1fr}}
+.resume-card{margin:0;display:flex;flex-direction:column;gap:12px;min-width:0}
+.resume-card figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--navy);font-size:18px}
+.resume-card figcaption .btn{padding:10px 16px;font-size:14px}
+.resume-card img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.12)}
 .rv-page.rv-img{padding:0}
 .rv-page.rv-img img{display:block;width:100%;height:auto}
 .rv-s{margin:2px 0}
@@ -489,7 +495,7 @@ nav a.is-active{color:var(--brass-lt)}
   <ul>
     <li><a href="#value">What I bring</a></li>
     <li><a href="#work">Work</a></li><li><a href="#recognition">Recognition</a></li>
-    <li><a href="#experience">Experience</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#skills">Skills</a></li><li><a href="#journal">Journal</a></li>
+    <li><a href="#experience">Experience</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#skills">Skills</a></li><li><a href="#journal">Journal</a></li><li><a href="#resume">Résumé</a></li>
     <li><a class="nav-cta" href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -718,6 +724,18 @@ nav a.is-active{color:var(--brass-lt)}
       <span class="t">Joseph Alexander Drew · Marketing &amp; Pre-Law · UConn</span>
       <p>Joseph Alexander Drew of Fairfield, Connecticut. Marketing student at the University of Connecticut, Class of 2029. Founder of UConn Project Cinema, Business Law Committee Chair, Eagle Scout.</p>
     </div>
+  </div>
+</div></section>
+
+<section class="sec paper" id="resume"><div class="in">
+  <div class="sec-head">
+    <span class="eyebrow">Résumé</span>
+    <h2>Two résumés, <em>one page each.</em></h2>
+    <p>Pick the version that fits the role: marketing or law. Tap a page to open the full PDF.</p>
+  </div>
+  <div class="resumes">
+    <figure class="resume-card"><figcaption><b>Marketing résumé</b><a class="btn btn-gold" href="Joseph-Drew-Resume-Marketing.pdf" download>Download PDF ↓</a></figcaption><a href="Joseph-Drew-Resume-Marketing.pdf" target="_blank" rel="noopener"><img src="Joseph-Drew-Resume-Marketing.jpg" alt="Joseph A. Drew marketing résumé" width="1700" height="2200" loading="lazy"></a></figure>
+    <figure class="resume-card"><figcaption><b>Law résumé</b><a class="btn btn-gold" href="Joseph-Drew-Resume-Law.pdf" download>Download PDF ↓</a></figcaption><a href="Joseph-Drew-Resume-Law.pdf" target="_blank" rel="noopener"><img src="Joseph-Drew-Resume-Law.jpg" alt="Joseph A. Drew law résumé" width="1700" height="2200" loading="lazy"></a></figure>
   </div>
 </div></section>
 
