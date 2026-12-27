@@ -879,7 +879,7 @@ nav a.is-active{color:var(--brass-lt)}
       var h=document.createElement('h3');h.textContent=c.textContent;var p=document.createElement('p');p.textContent=c.getAttribute('data-d');
       var src=document.createElement('span');src.className='src';src.textContent=c.getAttribute('data-s');
       panel.appendChild(s);panel.appendChild(h);panel.appendChild(p);panel.appendChild(src);
-      if(window.innerWidth<860)panel.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});});
+      if(e.isTrusted&&window.innerWidth<860)panel.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});});
     var first=chipsBox.querySelector('.sk');if(first)first.click();
   }
 
